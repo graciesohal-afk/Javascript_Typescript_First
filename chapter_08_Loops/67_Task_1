@@ -1,0 +1,19 @@
+let length = 20
+
+/*
+length >= 22 (Equilateral)
+length >= 22   &&  score>=15 (Isoceles)
+length < 20 (Scalene)
+
+*/
+
+if (length >= 22) {
+    console.log("equilateral")
+}
+else if (length >= 22 && score >= 15) {
+    console.log("isosceles")
+}
+else if (length < 20) {
+    console.log("scalene")
+}
+
