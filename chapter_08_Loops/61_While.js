@@ -9,3 +9,9 @@ while (ravi <= 15) {
     console.log("ravi has learned programming", ravi, "times");
     ravi++;
 }
+
+let rav = 18;
+while (rav <= 15) {
+    console.log("ravi has learned programming", rav, "times");
+    rav++;
+}
